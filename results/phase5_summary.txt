@@ -1,0 +1,11 @@
+PHASE 5 - IBM HARDWARE VALIDATION
+========================================
+
+Test inputs:      [1.1767 2.9868 2.2996 1.8807]
+Circuit weights:  [0.4901 0.4901 0.1825 2.7212]
+
+Simulator output: [-0.988  -0.666  -0.305  -0.0771]
+Hardware output:  [-0.793  -0.6348 -0.3359 -0.0449]
+
+Avg difference:   0.0723
+Job ID:           d7udag7mrars73d6rb3g

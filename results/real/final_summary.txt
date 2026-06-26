@@ -1,0 +1,13 @@
+Q-FL REAL EEG DATA - FINAL RESULTS
+========================================
+
+Subjects used: [1, 2, 3]
+Samples per client: 45
+Task: Left fist vs Right fist motor imagery
+
+Baseline accuracy: 66.7%
+
+Classical FL  - FL: 61.5%  Server: 58.8%
+Q-FL 4 qubits - FL: 58.9%  Server: 58.8%
+Quantum improvement: +0.0%
+IBM Hardware validation: 0.0723 avg diff (Excellent)

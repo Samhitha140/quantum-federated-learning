@@ -1,0 +1,38 @@
+# Dataset — too large for GitHub (download separately from PhysioNet)
+data/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Saved model weights and numpy arrays
+results/*.pth
+results/*.npy
+results/real/*.pth
+results/real/*.npy
+
+# Environment variables / secrets
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Logs
+*.log
